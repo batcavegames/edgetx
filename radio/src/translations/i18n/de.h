@@ -1022,6 +1022,7 @@
 #define TR_STATISTICS                  "Statistik Timer Gas"
 #define TR_ABOUT_US                    "Die Programmierer"
 #define TR_USB_JOYSTICK                "USB Joystick (HID)"
+#define TR_USB_XBOX                    "USB Xbox"
 #define TR_USB_MASS_STORAGE            "USB Speicher (SD)"
 #define TR_USB_SERIAL                  "USB Seriell (VCP)"
 #define TR_SETUP_SCREENS               "Setup Hauptbildschirme"

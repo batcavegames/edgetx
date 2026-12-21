@@ -1068,6 +1068,7 @@
 #define TR_ABOUT_US                       "정보"
 
 #define TR_USB_JOYSTICK                   "USB 조이스틱 (HID)"
+#define TR_USB_XBOX                    "USB Xbox"
 #define TR_USB_MASS_STORAGE               "USB 저장소 (SD)"
 #define TR_USB_SERIAL                     "USB 시리얼 (VCP)"
 #define TR_SETUP_SCREENS                  "설정 화면"

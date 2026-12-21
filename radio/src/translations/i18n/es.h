@@ -1018,6 +1018,7 @@
 #define TR_STATISTICS          "Estadísticas"
 #define TR_ABOUT_US            "Nosotros"
 #define TR_USB_JOYSTICK        "Joystick USB (HID)"
+#define TR_USB_XBOX                    "USB Xbox"
 #define TR_USB_MASS_STORAGE    "Almaz. USB (SD)"
 #define TR_USB_SERIAL          "Serie USB (VCP)"
 #define TR_SETUP_SCREENS       "Pantallas config"

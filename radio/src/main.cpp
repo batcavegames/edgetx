@@ -89,6 +89,10 @@ void openUsbMenu()
     TRACE("USB set joystick");
     setSelectedUsbMode(USB_JOYSTICK_MODE);
   });
+  _usbMenu->addLine(STR_USB_XBOX, [] {
+    TRACE("USB set xbox");
+    setSelectedUsbMode(USB_XBOX_MODE);
+  });
   _usbMenu->addLine(STR_USB_MASS_STORAGE, [] {
     TRACE("USB mass storage");
     setSelectedUsbMode(USB_MASS_STORAGE_MODE);
@@ -109,6 +113,8 @@ void onUSBConnectMenu(const char *result)
     setSelectedUsbMode(USB_MASS_STORAGE_MODE);
   } else if (result == STR_USB_JOYSTICK) {
     setSelectedUsbMode(USB_JOYSTICK_MODE);
+  } else if (result == STR_USB_XBOX) {
+    setSelectedUsbMode(USB_XBOX_MODE);
   }
 #if defined(USB_SERIAL)
   else if (result == STR_USB_SERIAL) {
@@ -125,9 +131,9 @@ void openUsbMenu()
   if (popupMenuHandler != onUSBConnectMenu) {
     POPUP_MENU_TITLE(STR_SELECT_MODE);
 #if defined(USB_SERIAL)
-    POPUP_MENU_START(onUSBConnectMenu, 3, STR_USB_JOYSTICK, STR_USB_MASS_STORAGE, STR_USB_SERIAL);
+    POPUP_MENU_START(onUSBConnectMenu, 4, STR_USB_JOYSTICK, STR_USB_XBOX, STR_USB_MASS_STORAGE, STR_USB_SERIAL);
 #else
-    POPUP_MENU_START(onUSBConnectMenu, 2, STR_USB_JOYSTICK, STR_USB_MASS_STORAGE);
+    POPUP_MENU_START(onUSBConnectMenu, 3, STR_USB_JOYSTICK, STR_USB_XBOX, STR_USB_MASS_STORAGE);
 #endif
   }
 }

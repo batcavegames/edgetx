@@ -26,6 +26,7 @@
 /* USER CODE BEGIN INCLUDE */
 #include "hal/usb_driver.h"
 #include "usb_descriptor.h"
+#include "usbd_xbox.h"
 #include "stamp.h"
 /* USER CODE END INCLUDE */
 
@@ -91,6 +92,8 @@
 #define USBD_HID_PRODUCT_FS_STRING          USB_NAME " Joystick"
 #define USBD_HID_CONFIGURATION_FS_STRING    "HID Config"
 #define USBD_HID_INTERFACE_FS_STRING        "HID Interface"
+
+#define USBD_XBOX_PRODUCT_FS_STRING         USB_NAME " Gamepad"
 
 #define USBD_CDC_VID                        USBD_VID_STM
 #define USBD_CDC_PID                        0x5740     // do not change, this ID is used by the ST USB driver for Windows
@@ -296,6 +299,7 @@ uint8_t * USBD_FS_DeviceDescriptor(USBD_SpeedTypeDef speed, uint16_t *length)
   UNUSED(speed);
 
   int vid, pid;
+  uint8_t dev_class = 0x00; // defined by the interface
 
   /* version has to be bcd coded */
   uint8_t version_minor = ((VERSION_MINOR / 10) << 4) | (VERSION_MINOR % 10);
@@ -306,6 +310,16 @@ uint8_t * USBD_FS_DeviceDescriptor(USBD_SpeedTypeDef speed, uint16_t *length)
       vid = USBD_HID_VID;
       pid = USBD_HID_PID;
       break;
+
+#if !defined(BOOT)
+    case USB_XBOX_MODE:
+      vid = XBOX_VID;
+      pid = XBOX_PID;
+      dev_class = 0xFF;
+      version_major = 0x02;
+      version_minor = 0x00;
+      break;
+#endif
 
     case USB_SERIAL_MODE:
       vid = USBD_CDC_VID;
@@ -337,9 +351,9 @@ uint8_t * USBD_FS_DeviceDescriptor(USBD_SpeedTypeDef speed, uint16_t *length)
       USB_DESC_TYPE_DEVICE,       /*bDescriptorType*/
       0x00,                       /*bcdUSB USB specification release number in binary-coded decimal*/
       0x02,
-      0x00,                       /*bDeviceClass*/
-      0x00,                       /*bDeviceSubClass*/
-      0x00,                       /*bDeviceProtocol*/
+      dev_class,                  /*bDeviceClass*/
+      dev_class,                  /*bDeviceSubClass*/
+      dev_class,                  /*bDeviceProtocol*/
       USB_MAX_EP0_SIZE,           /*bMaxPacketSize*/
       LOBYTE(vid),                /*idVendor*/
       HIBYTE(vid),                /*idVendor*/
@@ -384,6 +398,11 @@ uint8_t * USBD_FS_ProductStrDescriptor(USBD_SpeedTypeDef speed, uint16_t *length
     case USB_JOYSTICK_MODE:
       USBD_GetString ((uint8_t*)USBD_HID_PRODUCT_FS_STRING, USBD_StrDesc, length);
       break;
+#if !defined(BOOT)
+    case USB_XBOX_MODE:
+      USBD_GetString ((uint8_t*)USBD_XBOX_PRODUCT_FS_STRING, USBD_StrDesc, length);
+      break;
+#endif
     case USB_SERIAL_MODE:
       USBD_GetString ((uint8_t*)USBD_CDC_PRODUCT_FS_STRING, USBD_StrDesc, length);
       break;

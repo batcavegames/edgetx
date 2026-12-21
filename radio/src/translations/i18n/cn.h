@@ -1023,6 +1023,7 @@
 #define TR_STATISTICS                  "统计"
 #define TR_ABOUT_US                    "关于"
 #define TR_USB_JOYSTICK                "USB 游戏柄 (HID)"
+#define TR_USB_XBOX                    "USB Xbox"
 #define TR_USB_MASS_STORAGE            "USB 存储器 (SD)"
 #define TR_USB_SERIAL                  "USB 串口 (VCP)"
 #define TR_SETUP_SCREENS               "设置显示页面"

@@ -72,6 +72,8 @@ if(NOT NATIVE_BUILD)
     ${STM32_DRIVER_DIR}/usbd_storage_msd.cpp
     ${STM32_DRIVER_DIR}/usbd_cdc.cpp
     ${STM32_DRIVER_DIR}/usbd_hid_joystick.c
+    ${STM32_DRIVER_DIR}/usbd_xbox.c
+    usb_xbox.cpp
   )
 
   if(DEBUG OR CLI OR USB_SERIAL)
