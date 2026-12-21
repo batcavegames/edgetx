@@ -1029,7 +1029,7 @@
 #define TR_STATISTICS                   "Statistik"
 #define TR_ABOUT_US                     "Om EdgeTX"
 #define TR_USB_JOYSTICK                 "USB-joystick (HID)"
-#define TR_USB_XBOX                    "USB Xbox"
+#define TR_USB_XBOX                    "USB Gamepad"
 #define TR_USB_MASS_STORAGE             "USB-lagring (SD)"
 #define TR_USB_SERIAL                   "USB Seriell (Debug)"
 #define TR_SETUP_SCREENS                "Setupskärmar"

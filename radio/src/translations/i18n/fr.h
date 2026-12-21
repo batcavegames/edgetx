@@ -1022,7 +1022,7 @@
 #define TR_STATISTICS                  "Statistiques"
 #define TR_ABOUT_US                    "A propos"
 #define TR_USB_JOYSTICK                "Joystick USB (HID)"
-#define TR_USB_XBOX                    "USB Xbox"
+#define TR_USB_XBOX                    "USB Gamepad"
 #define TR_USB_MASS_STORAGE            "Stockage USB (SD)"
 #define TR_USB_SERIAL                  "Port série (VCP)"
 #define TR_SETUP_SCREENS               "Config. Écrans"

@@ -1024,7 +1024,7 @@
 #define TR_STATISTICS                  "Статистика"
 #define TR_ABOUT_US                    "Про..."
 #define TR_USB_JOYSTICK                "USB Джойстик (HID)"
-#define TR_USB_XBOX                    "USB Xbox"
+#define TR_USB_XBOX                    "USB Gamepad"
 #define TR_USB_MASS_STORAGE            "USB Сховище (SD)"
 #define TR_USB_SERIAL                  "USB Посл. порт (VCP)"
 #define TR_SETUP_SCREENS               "Налаштування екранів"

@@ -1026,7 +1026,7 @@
 #define TR_STATISTICS                  "סטטיסטיקות"
 #define TR_ABOUT_US                    "מידע על"
 #define TR_USB_JOYSTICK                "חיבור משחק (HID)"
-#define TR_USB_XBOX                    "USB Xbox"
+#define TR_USB_XBOX                    "USB Gamepad"
 #define TR_USB_MASS_STORAGE            "חיבור העברת נתונים (SD)"
 #define TR_USB_SERIAL                  "חיבור סריילי (VCP)"
 #define TR_SETUP_SCREENS               "הגדרות מסכים"

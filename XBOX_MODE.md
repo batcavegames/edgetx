@@ -1,6 +1,6 @@
-# USB Xbox mode (Velocidrone fork)
+# USB Gamepad (XInput) mode (Velocidrone fork)
 
-This fork of EdgeTX 2.12.6 adds a **USB Xbox** mode. In this mode the radio
+This fork of EdgeTX 2.12.6 adds a **USB Gamepad** mode. In this mode the radio
 shows up over USB as a wired Xbox 360 controller (XInput, VID 045E / PID 028E)
 instead of a HID joystick. Simulators can then use it on platforms that only
 accept approved game controllers, such as iOS (18 and later).
@@ -9,7 +9,7 @@ accept approved game controllers, such as iOS (18 and later).
 
 1. Flash the firmware (tested on RadioMaster Pocket).
 2. In SYS > USB Mode, choose **Ask**.
-3. Plug in USB and pick **USB Xbox** from the menu.
+3. Plug in USB and pick **USB Gamepad** from the menu.
 
 The radio appears as "<radio name> Gamepad".
 

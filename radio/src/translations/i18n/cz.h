@@ -1022,7 +1022,7 @@
 #define TR_STATISTICS                  "Statistika"
 #define TR_ABOUT_US                    "O nás"
 #define TR_USB_JOYSTICK                "USB Joystick (HID)"
-#define TR_USB_XBOX                    "USB Xbox"
+#define TR_USB_XBOX                    "USB Gamepad"
 #define TR_USB_MASS_STORAGE            "USB Disk (SD)"
 #define TR_USB_SERIAL                  "USB Serial (VCP)"
 #define TR_SETUP_SCREENS               "Obrazovky nastavení"
